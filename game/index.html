@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TARGA SOLARE '66 — Vintage Riviera Grand Prix</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <canvas id="game-canvas"></canvas>
+    <div id="ui-root"></div>
+  </div>
+
+  <!-- Data Modules -->
+  <script src="data/circuits.js"></script>
+  <script src="data/drivers.js"></script>
+  <script src="data/upgrades.js"></script>
+
+  <!-- Engine Modules -->
+  <script src="engine/input.js"></script>
+  <script src="engine/audio.js"></script>
+  <script src="engine/loop.js"></script>
+
+  <!-- Simulation Modules -->
+  <script src="sim/track.js"></script>
+  <script src="sim/physics.js"></script>
+  <script src="sim/ai.js"></script>
+  <script src="sim/race.js"></script>
+
+  <!-- Renderer Modules -->
+  <script src="render/world.js"></script>
+  <script src="render/cars.js"></script>
+  <script src="render/fx.js"></script>
+
+  <!-- UI Modules -->
+  <script src="ui/hud.js"></script>
+  <script src="ui/title.js"></script>
+  <script src="ui/paddock.js"></script>
+  <script src="ui/recap.js"></script>
+
+  <!-- Main Entrypoint -->
+  <script src="main.js"></script>
+</body>
+</html>
